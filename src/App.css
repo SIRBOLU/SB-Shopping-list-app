@@ -1,0 +1,119 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: #061b31;
+  position: relative;
+  
+}
+.cover {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  margin: 3rem 0;
+  background: #061b31;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(153, 236, 164, 0.1);
+  width: 400px;
+}
+
+.header h1 {
+  text-align: center;
+  color: #061b31;
+  margin-bottom: 25px;
+}
+
+/* ====== Input and Add Button ====== */
+.item-wrapper {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.item-wrapper input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.add-btn {
+  padding: 10px 15px;
+  background-color: #28a745;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.add-btn:hover {
+  background-color: #218838;
+}
+
+/* ====== List Styling ====== */
+ol {
+  padding-left: 0;
+  list-style-position: inside;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f1f3f5;
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 15px;
+}
+/* li div {
+  display: flex;
+  gap: 2px;
+} */
+/* ====== Buttons beside items ====== */
+.edit-btn,
+.delete-btn {
+  margin-left: 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s ease-in-out;
+}
+
+.edit-btn {
+  background-color: #ffc107;
+  color: #333;
+}
+
+.edit-btn:hover {
+  background-color: #e0a800;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #b02a37;
+}
+.button-wrapper{
+  display: flex;
+  gap: 10px;
+}
